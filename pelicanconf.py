@@ -26,7 +26,7 @@ STATIC_PATHS = ["images", "extra"]
 EXTRA_PATH_METADATA = {
     "extra/.nojekyll": {"path": ".nojekyll"},
     # Uncomment once you own a custom domain (see INSTALL.md):
-    # "extra/CNAME": {"path": "CNAME"},
+    "extra/CNAME": {"path": "CNAME"},
 }
 # Never treat the example CNAME as content.
 IGNORE_FILES = [".#*", "CNAME.example"]
@@ -56,7 +56,9 @@ def css_color(value, default="#928374"):
         return default
     if _CSS_COLOR.fullmatch(value) and "url" not in value.lower():
         return value
-    logging.getLogger("pelican").warning("Ignoring invalid Cart_color %r; using %s", value, default)
+    logging.getLogger("pelican").warning(
+        "Ignoring invalid Cart_color %r; using %s", value, default
+    )
     return default
 
 
@@ -67,17 +69,19 @@ JINJA_FILTERS = {"css_color": css_color}
 # Inline styles are allowed because the console's CSS-only state uses them.
 # Embedding videos later? Add e.g. "frame-src https://www.youtube-nocookie.com".
 # Set to "" to disable.
-CONTENT_SECURITY_POLICY = "; ".join([
-    "default-src 'self'",
-    "script-src 'self'",
-    "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data:",
-    "font-src 'self'",
-    "connect-src 'self'",
-    "object-src 'none'",
-    "base-uri 'self'",
-    "form-action 'self'",
-])
+CONTENT_SECURITY_POLICY = "; ".join(
+    [
+        "default-src 'self'",
+        "script-src 'self'",
+        "style-src 'self' 'unsafe-inline'",
+        "img-src 'self' data:",
+        "font-src 'self'",
+        "connect-src 'self'",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'self'",
+    ]
+)
 
 # --- URLs (clean, folder-style) ----------------------------------------------
 ARTICLE_URL = "posts/{slug}/"
