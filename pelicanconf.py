@@ -12,7 +12,7 @@ ROOT = Path(__file__).parent
 AUTHOR = "Justin Cox"
 SITENAME = "Justin's Online Space"
 SITE_TAGLINE = "Can we just go back to the 90's? Please?"
-SITEURL = "https://JNCox55.github.io"
+SITEURL = "https://www.justindev.me"
 
 TIMEZONE = "America/New_York"
 DEFAULT_LANG = "en"
