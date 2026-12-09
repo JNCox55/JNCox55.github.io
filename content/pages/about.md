@@ -13,3 +13,4 @@ You can also find me here:
 * Twitch (Game Dev): [https://www.twitch.tv/bitbeginnings](https://www.twitch.tv/bitbeginnings)
 * Twitch (Gaming): [https://www.twitch.tv/majormoose55](https://www.twitch.tv/majormoose55)
 * My Games: [https://bitbeginnings.itch.io](https://bitbeginnings.itch.io)
+* Merch: [https://bit-beginnings-shop.fourthwall.com](https://bit-beginnings-shop.fourthwall.com)
